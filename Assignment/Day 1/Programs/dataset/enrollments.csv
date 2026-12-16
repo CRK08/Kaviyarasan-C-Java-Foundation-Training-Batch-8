@@ -1,0 +1,20 @@
+enrollmentId,learnerId,courseId,courseName,enrollmentDate,enrollmentStatus
+5037,L1016,C-CLD-106,Cloud-Native Microservices with Java,2026-10-07,Completed
+5093,L1002,C-CLD-106,Cloud-Native Microservices with Java,2026-12-08,Active
+5003,L1002,C-CLD-106,Cloud-Native Microservices with Java,2026-12-02,Completed
+5089,L1021,C-DSA-102,Data Structures and Algorithms in Java,2026-11-15,Active
+5008,L1004,C-JAVA-101,Core Java SE 25 Foundations,2026-12-06,Active
+5002,L1001,C-CLD-106,Cloud-Native Microservices with Java,2026-11-14,Active
+5081,L1049,C-SYS-105,Object-Oriented System Design,2026-12-13,Active
+5083,L1048,C-SYS-105,Object-Oriented System Design,2026-10-26,Active
+5064,L1026,C-SQL-103,Relational Databases and MySQL 8.4,2026-10-02,Dropped
+5056,L1023,C-SPR-104,Enterprise Java and Spring Boot,2026-12-22,Completed
+5017,L1008,C-SYS-105,Object-Oriented System Design,2026-09-02,Active
+5062,L1026,C-SYS-105,Object-Oriented System Design,2026-10-03,Completed
+5067,L1028,C-CLD-106,Cloud-Native Microservices with Java,2026-09-25,Completed
+5079,L1022,C-SYS-105,Object-Oriented System Design,2026-12-15,Active
+5005,L1002,C-SYS-105,Object-Oriented System Design,2026-12-07,Active
+5100,L1003,C-SQL-103,Relational Databases and MySQL 8.4,2026-12-05,Active
+5066,L1027,C-CLD-106,Cloud-Native Microservices with Java,2026-12-13,Active
+5080,L1054,C-SPR-104,Enterprise Java and Spring Boot,2026-09-13,Completed
+5058,L1024,C-CLD-106,Cloud-Native Microservices with Java,2026-11-01,Active
