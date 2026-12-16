@@ -1,0 +1,127 @@
+//Problem 1 - Search an Element in a Binary Search Tree
+
+Problem Statement:
+Write a Java program to search for a given element in a Binary Search Tree (BST). If the element exists, display that it is found; otherwise, display that it is not found.
+
+Pseudocode:
+START
+Create a Binary Search Tree
+FUNCTION search(root, key)
+IF root is NULL
+RETURN false
+IF root.data equals key
+RETURN true
+IF key is less than root.data
+RETURN search(root.left, key)
+ELSE
+RETURN search(root.right, key)
+END FUNCTION
+Search for the given element
+IF found
+PRINT "Element found"
+ELSE
+PRINT "Element not found"
+STOP
+
+Time Complexity for BST Search – O(h), where h is the height of the tree.
+Average Time Complexity – O(log n).
+Worst-case Time Complexity – O(n).
+Overall Time Complexity – O(h).
+Reason – Binary Search Tree follows an ordered structure. If the search element is smaller than the current node, we move left; otherwise, we move right. This avoids checking every node in a balanced tree.
+
+//Problem 2 - Find the Frequency of Elements Using HashMap
+
+Problem Statement:
+Write a Java program to count the frequency of each element in an array using HashMap. Display each element along with the number of times it occurs.
+
+Pseudocode:
+START
+Create an array of elements
+Create an empty HashMap
+FOR each element in the array
+IF element exists in HashMap
+Increase its frequency by 1
+ELSE
+Insert element with frequency 1
+PRINT element and its frequency
+STOP
+
+Time Complexity for HashMap Insertion and Retrieval – O(1) average.
+Overall Time Complexity – O(n) average.
+Reason – HashMap stores elements as keys and their frequencies as values. It allows efficient lookup and updating of frequencies without repeatedly scanning the entire array.
+
+//Problem 3: Find Pair with Given Sum (Two Pointer Technique)
+
+Problem Statement:
+Write a Java program to find whether two elements in a sorted array add up to a given target value using the Two Pointer technique. If a pair is found, display the elements.
+
+Pseudocode:
+START
+Create a sorted array
+Set target value
+Set left = 0
+Set right = array length - 1
+WHILE left is less than right
+Calculate sum = arr[left] + arr[right]
+IF sum equals target
+PRINT the pair
+STOP
+ELSE IF sum is less than target
+Increase left by 1
+ELSE
+Decrease right by 1
+END WHILE
+PRINT "Pair Not Found"
+STOP
+
+Time Complexity for Two Pointer Search – O(n).
+Overall Time Complexity – O(n).
+Reason – The array is already sorted, so two pointers can start from opposite ends. If the sum is smaller than the target, the left pointer moves forward. If the sum is greater, the right pointer moves backward. This avoids checking every possible pair.
+
+//Problem 4: Maximum Sum of Subarray of Size K
+
+Problem Statement:
+Write a Java program to find the maximum sum of consecutive K elements in an array using the Sliding Window technique.
+
+Pseudocode:
+START
+Create an array and assign K
+Calculate the sum of the first K elements
+Set maximum sum as the current sum
+FOR i from K to array length - 1
+Remove the outgoing element from sum
+Add the incoming element to sum
+IF current sum is greater than maximum sum
+Update maximum sum
+END FOR
+PRINT maximum sum
+STOP
+
+Time Complexity for Initial Window Calculation – O(k).
+Time Complexity for Sliding Window – O(n-k).
+Overall Time Complexity – O(n).
+Reason – Sliding Window avoids recalculating the sum of every consecutive group. Instead, it removes the outgoing element and adds the incoming element, reducing unnecessary calculations.
+
+//Problem 5: Detect Duplicate Elements Using HashSet
+
+Problem Statement:
+Write a Java program to identify whether an array contains duplicate elements using HashSet. If an element already exists in the HashSet, it indicates a duplicate.
+
+Pseudocode:
+START
+Create an array of elements
+Create an empty HashSet
+FOR each element in the array
+IF element already exists in HashSet
+PRINT duplicate element
+STOP
+ELSE
+Add element to HashSet
+END IF
+END FOR
+PRINT "No duplicates found"
+STOP
+
+Time Complexity for HashSet Insertion and Search – O(1) average.
+Overall Time Complexity – O(n) average.
+Reason – HashSet stores only unique elements. Before inserting an element, we check whether it already exists. This helps identify duplicates without comparing every pair of elements.
