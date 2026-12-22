@@ -1,11 +1,9 @@
 Set 1 – Retail Order Desk
 
+ASSIGNMENT – COMPLEXITY, EXECUTION RESULTS & DATA STRUCTURE RATIONALE
+
 Business Scenario:
 An online retailer processes about 50,000 orders a day. Support agents must locate an order instantly, the warehouse needs orders ranked for dispatch, and finance must flag duplicate submissions before payment is captured.
-
-
-
-ASSIGNMENT – COMPLEXITY, EXECUTION RESULTS & DATA STRUCTURE RATIONALE
 
 TASK 1 – SEARCHING (LINEAR SEARCH & BINARY SEARCH)
 
