@@ -1,11 +1,9 @@
 Set 1 – Retail Order Desk
 
+ASSIGNMENT – COMPLEXITY, EXECUTION RESULTS & DATA STRUCTURE RATIONALE
+
 Business Scenario:
 An online retailer processes about 50,000 orders a day. Support agents must locate an order instantly, the warehouse needs orders ranked for dispatch, and finance must flag duplicate submissions before payment is captured.
-
-
-
-ASSIGNMENT – COMPLEXITY, EXECUTION RESULTS & DATA STRUCTURE RATIONALE
 
 TASK 1 – SEARCHING (LINEAR SEARCH & BINARY SEARCH)
 
@@ -14,8 +12,8 @@ Data Structure: Array
 Execution Results:
 - Linear Search: Target record found (as per program output).
 - Binary Search: Target record found (as per program output).
-- Linear Search Performance: [Insert measured time] ns
-- Binary Search Performance: [Insert measured time] ns
+- Linear Search Performance: 2567300 ns
+- Binary Search Performance: 66900 ns
 
 Time Complexity:
 - Linear Search: O(n)
@@ -61,7 +59,6 @@ Data Structure: HashSet
 Execution Results:
 - Duplicate records: Detected using customer ID and amount within the same minute.
 - Duplicate detection completed using HashSet.
-- Execution Performance: [Insert measured time] ns
 
 Time Complexity:
 - Average: O(n)
@@ -86,8 +83,8 @@ Execution Results:
 - Previous amounts successfully restored.
 
 Performance:
-- Manual Stack: [Insert measured time] ns
-- Built-in Stack (ArrayDeque): [Insert measured time] ns
+- Manual Stack: 16931900 ns
+- Built-in Stack (ArrayDeque): 497700 ns
 
 Time Complexity:
 - Push: O(1) amortized
@@ -107,8 +104,8 @@ Execution Results:
 - Orders dispatched in arrival order: 1001, 1002, 1003, 1004, 1005.
 
 Performance:
-- Manual Queue: [Insert measured time] ns
-- Built-in Queue (ArrayDeque): [Insert measured time] ns
+- Manual Queue: 6943800 ns
+- Built-in Queue (ArrayDeque): 570700 ns
 
 Time Complexity:
 - Enqueue: O(1) amortized
@@ -149,9 +146,3 @@ Space Complexity:
 
 Rationale:
 Dynamic Programming evaluates possible combinations and guarantees the minimum coin count for the standard unlimited coin-change problem. Greedy selects the largest available denomination first but does not always guarantee an optimal solution.
-
-OVERALL CONCLUSION
-
-Different data structures and algorithms are selected according to the problem requirements. Searching locates records, sorting arranges records, HashSet detects duplicates, Stack handles undo operations, Queue manages dispatch order, and Dynamic Programming solves optimization problems.
-
-The selection of an appropriate algorithm improves efficiency in terms of execution time and memory usage.
