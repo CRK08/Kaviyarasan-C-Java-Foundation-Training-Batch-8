@@ -145,4 +145,14 @@ Space Complexity:
 - Greedy: O(C)
 
 Rationale:
+<<<<<<< HEAD:Assignment/Day 1/Set 1/Assignment report.md
 Dynamic Programming evaluates possible combinations and guarantees the minimum coin count for the standard unlimited coin-change problem. Greedy selects the largest available denomination first but does not always guarantee an optimal solution.
+=======
+Dynamic Programming evaluates possible combinations and guarantees the minimum coin count for the standard unlimited coin-change problem. Greedy selects the largest available denomination first but does not always guarantee an optimal solution.
+
+OVERALL CONCLUSION
+
+Different data structures and algorithms are selected according to the problem requirements. Searching locates records, sorting arranges records, HashSet detects duplicates, Stack handles undo operations, Queue manages dispatch order, and Dynamic Programming solves optimization problems.
+
+The selection of an appropriate algorithm improves efficiency in terms of execution time and memory usage.
+>>>>>>> b8a137ef7c2aacd63a1f20bae04a9ae871768b51:Assignment/Day 1/Assignment report.txt
